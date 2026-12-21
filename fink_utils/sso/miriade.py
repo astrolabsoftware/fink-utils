@@ -318,7 +318,7 @@ def get_miriade_data(
     >>> pdfEphem = get_miriade_data(pdf, survey="ztf", observer="I41", shift=15.0)
     >>> assert "Phase" in pdfEphem.columns
 
-    >>> pdf = get_sso_data("1996 TC28", survey="lsst", withEphem=False)
+    >>> pdf = get_sso_data("J81E28G", survey="lsst", withEphem=False)
     >>> pdfEphem = get_miriade_data(pdf, survey="lsst", observer="X05", shift=0.0)
     >>> assert "Phase" in pdfEphem.columns
     """
